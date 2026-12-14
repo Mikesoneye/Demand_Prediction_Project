@@ -1,4 +1,6 @@
 # Demand_Prediction_Project
+## Live Demo
+[Click here to access the Demand Forecasting App](https://demandpredictionproject-jccfn7evmfnjgjfjqggsne.streamlit.app/)
 ### An end-to-end machine learning project exploring demand prediction using Python, exploratory data analysis, XGBoost regression, model evaluation, and an interactive Streamlit application.
 ## Project Overview
 ### Retail demand prediction can support inventory planning, purchasing decisions, replenishment, and operational efficiency. This project analyzes a retail dataset containing 76,000 observations and develops machine-learning models to estimate demand using pricing, discounts, inventory, promotion, and product category information.
